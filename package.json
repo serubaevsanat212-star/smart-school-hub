@@ -1,0 +1,11 @@
+{
+  "name": "smart-school-hub",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {"start": "node server.js"},
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
